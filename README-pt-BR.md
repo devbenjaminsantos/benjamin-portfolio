@@ -26,7 +26,7 @@ O portfólio foi desenvolvido com HTML, CSS e JavaScript, sem frameworks. E cont
 
 Aplicação de gestão financeira pessoal com autenticação, metas, análises, importação de dados e infraestrutura em nuvem.
 
-- [Acessar aplicação](https://hestia-app.vercel.app)
+- [Acessar aplicação](https://hestia-app-benjamin-santos.vercel.app/login)
 - [Ver repositório](https://github.com/devbenjaminsantos/hestia-app)
 
 ### RunBase
